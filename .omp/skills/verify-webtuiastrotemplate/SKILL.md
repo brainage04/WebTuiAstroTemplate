@@ -26,7 +26,7 @@ Click **Start here**, **View features** and **Update status** in order. Playwrig
 
 ## Evidence
 
-Require exit zero and `Verified WebTuiAstroTemplate` in the log. Check the two link destinations in the trace and the timestamp in `status.png` and `status.aria`.
+Require exit zero and `Verified WebTuiAstroTemplate` in the log. Check `Start here http://127.0.0.1/#quick-start` and `View features http://127.0.0.1/#features` there. Inspect the timestamp in `status.png` and `status.aria`.
 
 ## Cleanup
 

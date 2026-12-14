@@ -13,13 +13,11 @@ a=$(command -v chromium)
 CHROMIUM_PATH=$a
 node --input-type=commonjs - "$sandbox" <<'NODE'
 const { chromium } = require(process.argv[2] + '/node_modules/playwright-core');
-const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const out = 'verify-proof/';
 (async () => {
   const context = await chromium.launchPersistentContext('', {
     executablePath: process.env.CHROMIUM_PATH, headless: true, chromiumSandbox: true,
-    
   });
   try {
     const page = context.pages()[0];
@@ -40,11 +38,11 @@ const out = 'verify-proof/';
     await page.getByRole('link', { name: 'Start here' }).click();
     await page.waitForURL('**/#quick-start');
     await page.getByText('npm run dev', { exact: true }).waitFor();
-    console.log('Start here: npm run dev');
+    console.log('Start here', page.url(), 'npm run dev');
     await page.getByRole('link', { name: 'View features' }).click();
     await page.waitForURL('**/#features');
     await page.getByText('WebTUI surface', { exact: true }).waitFor();
-    console.log('View features: WebTUI surface');
+    console.log('View features', page.url(), 'WebTUI surface');
     await page.getByRole('button', { name: 'Update status' }).click();
     await page.getByText(/^Template script wired at /).waitFor();
     await proof('status');
