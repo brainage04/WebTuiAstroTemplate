@@ -32,8 +32,12 @@ const featureCards = [
     <PageHeader title="An Astro starter for terminal-style websites" />
 
     <div class="hero-actions" aria-label="Template actions">
-      <a class="action-button" href="#quick-start">Start here</a>
-      <a class="action-button action-button--ghost" href="#features">View features</a>
+      <a class="action-button" href="#quick-start">
+        Start here
+      </a>
+      <a class="action-button action-button--ghost" href="#features">
+        View features
+      </a>
     </div>
 
     <section class="metric-grid" aria-label="Template contents">
@@ -44,7 +48,9 @@ const featureCards = [
 
     <TerminalPanel title="Quick start" id="quick-start">
       <ol class="timeline">
-        {starterSteps.map((step) => <li>{step}</li>)}
+        {starterSteps.map((step) => (
+          <li>{step}</li>
+        ))}
       </ol>
 
       <div class="terminal-command" aria-label="Install and run commands">
@@ -55,21 +61,24 @@ const featureCards = [
     </TerminalPanel>
 
     <section class="grid" id="features" aria-label="Template features">
-      {
-        featureCards.map((feature) => (
-          <TerminalPanel title={feature.title} class="feature-card" shear="none">
-            <p>{feature.body}</p>
-          </TerminalPanel>
-        ))
-      }
+      {featureCards.map((feature) => (
+        <TerminalPanel title={feature.title} class="feature-card" shear="none">
+          <p>{feature.body}</p>
+        </TerminalPanel>
+      ))}
     </section>
 
     <TerminalPanel title="Interactive pattern">
       <div class="status-demo">
-        <p id="status-output" aria-live="polite">
-          Client scripts live in <code>src/scripts</code> and target explicit element IDs.
-        </p>
-        <button class="action-button" type="button" id="status-button">Update status</button>
+        <div class="status-message" aria-live="polite">
+          <p>
+            Client scripts live in <code>src/scripts</code> and target explicit element IDs.
+          </p>
+          <p id="status-output"></p>
+        </div>
+        <button class="action-button" type="button" id="status-button">
+          Update status
+        </button>
       </div>
     </TerminalPanel>
   </div>
@@ -86,6 +95,7 @@ const featureCards = [
 
   :global(.feature-card p) {
     margin: 0;
+    text-wrap: balance;
     color: var(--foreground1);
   }
 
@@ -128,7 +138,16 @@ const featureCards = [
     justify-items: start;
   }
 
-  .status-demo p {
+  .status-message {
+    display: grid;
+  }
+
+  .status-message:has(#status-output:not(:empty)) > :first-child {
+    visibility: hidden;
+  }
+
+  .status-message p {
+    grid-area: 1 / 1;
     margin: 0;
     color: var(--foreground1);
   }
