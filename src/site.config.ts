@@ -1,7 +1,7 @@
 import type { SiteConfig } from '@brainage04/astro-shell/config';
 
 export const siteConfig = {
-  siteName: 'WebTuiAstroTemplate',
+  siteName: 'WebTUI Astro Template',
   description: 'A dark terminal-inspired Astro starter for WebTUI-styled static sites.',
   navItems: [
     { name: 'Home', href: '/', activeMode: 'exact' },
