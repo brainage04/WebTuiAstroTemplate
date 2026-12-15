@@ -1,4 +1,3 @@
-/* This site's column is wider than the shell's 70rem default. */
 html:root {
   --site-column-width: 76rem;
 }
