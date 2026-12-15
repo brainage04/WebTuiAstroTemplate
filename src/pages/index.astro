@@ -1,5 +1,6 @@
 ---
 import PageHeader from '@brainage04/astro-shell/components/PageHeader.astro';
+import ProjectName from '@brainage04/astro-shell/components/ProjectName.astro';
 import SiteLayout from '@brainage04/astro-shell/components/SiteLayout.astro';
 import StatCard from '@brainage04/astro-shell/components/StatCard.astro';
 import TerminalPanel from '@brainage04/astro-shell/components/TerminalPanel.astro';
@@ -56,7 +57,7 @@ const featureCards = [
       <div class="terminal-command" aria-label="Install and run commands">
         <code>npm install</code>
         <code>npm run dev</code>
-        <code>PUBLIC_BASE_PATH=/YourRepoName npm run build</code>
+        <code>PUBLIC_BASE_PATH=/<ProjectName name="YourRepoName" /> npm run build</code>
       </div>
     </TerminalPanel>
 
