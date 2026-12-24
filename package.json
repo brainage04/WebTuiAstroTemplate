@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@brainage04/web-ui-checks": "https://codeload.github.com/brainage04/WebUiChecks/tar.gz/a8bbe3df780a36fc9529a72fa23fcc3f943ac098",
+    "@brainage04/web-ui-checks": "https://codeload.github.com/brainage04/WebUiChecks/tar.gz/1be984db7c804f423dbd7bfde4f6264a4b863174",
     "@playwright/test": "1.66.1",
     "astro": "7.5.2",
     "eslint": "10.17.0",
