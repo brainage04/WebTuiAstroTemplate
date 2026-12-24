@@ -10,14 +10,17 @@
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "test:ui": "astro build && playwright test"
   },
   "dependencies": {
-    "@brainage04/astro-shell": "https://codeload.github.com/brainage04/AstroShell/tar.gz/2b65bfa5570defcf98779d76082e586202652e7d",
+    "@brainage04/astro-shell": "https://codeload.github.com/brainage04/AstroShell/tar.gz/16c5afd6d856a44bc0dfda321cb5fb8c284073ee",
     "@webtui/css": "0.1.10"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
+    "@brainage04/web-ui-checks": "https://codeload.github.com/brainage04/WebUiChecks/tar.gz/a8bbe3df780a36fc9529a72fa23fcc3f943ac098",
+    "@playwright/test": "1.66.1",
     "astro": "7.5.2",
     "eslint": "10.17.0",
     "prettier": "3.10.3",
