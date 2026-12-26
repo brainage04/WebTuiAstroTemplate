@@ -25,6 +25,12 @@ npm run format:check
 npm run build
 ```
 
+```bash
+CHROMIUM_PATH="$(command -v chromium)" npm run test:ui
+```
+
+`test:ui` builds the site and runs [WebUiChecks](https://github.com/brainage04/WebUiChecks) on every page at eight sizes. It finds new pages by itself. Reports and pictures go to `test-results/`. CI runs it on every PR.
+
 ## Deployment
 
 Pushes to `main` are validated and deployed to GitHub Pages by AstroShell's reusable workflows. The deployment derives the correct site and base path for either a user site or a project site.
