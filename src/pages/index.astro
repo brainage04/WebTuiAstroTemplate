@@ -32,7 +32,7 @@ const featureCards = [
   <div class="site-stack">
     <PageHeader title="An Astro starter for terminal-style websites" />
 
-    <div class="hero-actions" aria-label="Template actions">
+    <div class="hero-actions" role="group" aria-label="Template actions">
       <a class="action-button" href="#quick-start">
         Start here
       </a>
@@ -54,7 +54,7 @@ const featureCards = [
         ))}
       </ol>
 
-      <div class="terminal-command" aria-label="Install and run commands">
+      <div class="terminal-command" role="group" aria-label="Install and run commands">
         <code>npm install</code>
         <code>npm run dev</code>
         <code>
@@ -75,13 +75,13 @@ const featureCards = [
 
     <TerminalPanel title="Interactive pattern">
       <div class="status-demo">
-        <div class="status-message" aria-live="polite">
+        <div class="status-message">
           <p>
             Client scripts live in <code>src/scripts</code> and target explicit element IDs.
           </p>
-          <p id="status-output"></p>
+          <p id="status-output" role="status" aria-label="Template script"></p>
         </div>
-        <button class="action-button" type="button" id="status-button">
+        <button class="action-button" type="button" id="status-button" aria-controls="status-output" disabled>
           Update status
         </button>
       </div>
