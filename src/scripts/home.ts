@@ -11,4 +11,5 @@ if (statusOutput instanceof HTMLParagraphElement && statusButton instanceof HTML
 
     statusOutput.textContent = `Template script wired at ${timestamp}.`;
   });
+  statusButton.disabled = false;
 }
